@@ -1,0 +1,17 @@
+{
+  "name": "restaurant-bill-splitter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Split one restaurant receipt by consumption using a local conversation or a reviewed bill.",
+  "engines": { "node": "20 || >=22" },
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "30.5.2"
+  },
+  "overrides": {
+    "glob": "14.0.9",
+    "minimatch": "11.0.13"
+  }
+}
