@@ -5,7 +5,8 @@
   "description": "Split one restaurant receipt by consumption using a local conversation or a reviewed bill.",
   "engines": { "node": "20 || >=22" },
   "scripts": {
-    "test": "jest --runInBand"
+    "test": "jest --runInBand",
+    "start": "node cli.js"
   },
   "devDependencies": {
     "jest": "30.5.2"

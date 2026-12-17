@@ -1,0 +1,3 @@
+Al: Soup. I paid €48.00.
+Bo: Pizza. I paid €40.00.
+Cy: Cake. We left a 10% tip.

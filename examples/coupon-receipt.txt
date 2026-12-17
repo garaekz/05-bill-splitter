@@ -1,0 +1,6 @@
+1 Soup   30.00   30.00
+1 Pizza  40.00   40.00
+1 Cake   60.00   60.00
+SUBTOTAL        130.00
+Coupon          -50.00
+TOTAL            80.00
